@@ -1,0 +1,2 @@
+reservation_id,guest_id,room_number,check_in_date,check_out_date,nightly_rate,status
+1,1,101,2026-12-20,2026-12-23,80.0,Booked

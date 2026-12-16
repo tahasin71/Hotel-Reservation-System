@@ -1,0 +1,3 @@
+room_number,room_type,price_per_night,maintenance_status
+101,Single,80.0,Available
+102,Double,120.0,Available
